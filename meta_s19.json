@@ -4,7 +4,7 @@
   "season": "Mùa 19",
   "seasonLabel": "Mùa 19",
   "patch": "16.24.1",
-  "lastUpdated": "2026-12-24",
+  "lastUpdated": "2026-12-25",
   "items": [
     {
       "id": "DA_Component_FryingPan",
@@ -9721,7 +9721,3389 @@
       "category": ""
     }
   ],
-  "comps": [],
+  "comps": [
+    {
+      "id": "comp_s19_c_phong_smeech",
+      "name": "Cổ Phong Smeech",
+      "tier": "S",
+      "playstyle": "Fast 9",
+      "difficulty": "Khó",
+      "avgPlacement": 1.6,
+      "traitsSummary": [
+        "4 Cổ Phong",
+        "2 Hitmaker",
+        "2 Jazz",
+        "2 Hát Chính"
+      ],
+      "units": [
+        {
+          "championId": "DA_Smeech19",
+          "isCarry": true,
+          "isTank": false,
+          "items": [
+            "DA_HextechGunblade",
+            "DA_SteraksGage",
+            "DA_HandOfJustice"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 3,
+          "col": 0
+        },
+        {
+          "championId": "DA_Janna19",
+          "isCarry": true,
+          "isTank": false,
+          "items": [
+            "DA_Heavenscale19_HeavenlyPrayer",
+            "DA_ThiefsGloves",
+            "DA_AdaptiveHelm"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 3,
+          "col": 6
+        },
+        {
+          "championId": "DA_LeeSin19",
+          "isCarry": true,
+          "isTank": false,
+          "items": [
+            "DA_SteraksGage",
+            "DA_Heavenscale19_HeavenlyPrayer",
+            "DA_ThiefsGloves"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 3,
+          "col": 1
+        },
+        {
+          "championId": "DA_MissFortune19",
+          "isCarry": true,
+          "isTank": false,
+          "items": [
+            "DA_LastWhisper",
+            "DA_InfinityEdge",
+            "DA_RedBuff"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 3,
+          "col": 5
+        },
+        {
+          "championId": "DA_Xayah19",
+          "isCarry": true,
+          "isTank": false,
+          "items": [
+            "DA_InfinityEdge",
+            "DA_SpearOfShojin",
+            "DA_LastWhisper"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 3,
+          "col": 2
+        },
+        {
+          "championId": "DA_Wukong19",
+          "isCarry": false,
+          "isTank": true,
+          "items": [
+            "DA_SpiritVisage",
+            "DA_GargoyleStoneplate",
+            "DA_AdaptiveHelm"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 0,
+          "col": 3
+        },
+        {
+          "championId": "DA_Galio19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 1,
+          "col": 3
+        },
+        {
+          "championId": "DA_Illaoi19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 1,
+          "col": 1
+        },
+        {
+          "championId": "DA_Lucian19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 1,
+          "col": 5
+        }
+      ],
+      "bestAugments": [],
+      "levelingRoadmap": "Fast 9 • Top 4: 100.0% • Top 1: 60.0% • Hạng TB: 1.60 • Cấp TB: 9.7 (10 trận rank cao)",
+      "guideEarly": "Giữ máu và tích đồ chuẩn cho Smeech; ưu tiên ghép sớm các trang bị lõi.",
+      "guideMid": "Kích mốc chính (4 Cổ Phong, 2 Hitmaker) theo nhịp Fast 9.",
+      "guideLate": "Hoàn thiện khung 9 tướng (Top 4: 100.0% • Top 1: 60.0% • Hạng TB: 1.60 • Cấp TB: 9.7 (10 trận rank cao))."
+    },
+    {
+      "id": "comp_s19_pentakill_sona",
+      "name": "Pentakill Sona",
+      "tier": "S",
+      "playstyle": "Fast 9",
+      "difficulty": "Khó",
+      "avgPlacement": 1.67,
+      "traitsSummary": [
+        "6 Pentakill",
+        "2 Dũng Sĩ",
+        "1 Nhà Sản Xuất",
+        "3 Biên Đạo"
+      ],
+      "units": [
+        {
+          "championId": "DA_Sona19",
+          "isCarry": true,
+          "isTank": false,
+          "items": [
+            "DA_VoidStaff",
+            "DA_GiantSlayer",
+            "DA_BlueBuff"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 3,
+          "col": 0
+        },
+        {
+          "championId": "DA_Mordekaiser19",
+          "isCarry": true,
+          "isTank": false,
+          "items": [
+            "DA_GuinsoosRageblade",
+            "DA_EdgeOfNight",
+            "DA_Bloodthirster"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 3,
+          "col": 6
+        },
+        {
+          "championId": "DA_Garen19",
+          "isCarry": true,
+          "isTank": false,
+          "items": [
+            "DA_WarmogsArmor",
+            "DA_Frontman19_Emblem",
+            "DA_GargoyleStoneplate"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 3,
+          "col": 1
+        },
+        {
+          "championId": "DA_Yorick19",
+          "isCarry": false,
+          "isTank": true,
+          "items": [
+            "DA_Crownguard",
+            "DA_GargoyleStoneplate",
+            "DA_WarmogsArmor"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 0,
+          "col": 3
+        },
+        {
+          "championId": "DA_Nidalee19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [
+            "DA_JeweledGauntlet",
+            "DA_GiantSlayer",
+            "DA_Pentakill19_Emblem"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 1,
+          "col": 3
+        },
+        {
+          "championId": "DA_Mel19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 1,
+          "col": 1
+        },
+        {
+          "championId": "DA_Viego19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 1,
+          "col": 5
+        },
+        {
+          "championId": "DA_Karthus19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 2,
+          "col": 2
+        },
+        {
+          "championId": "DA_Olaf19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 2,
+          "col": 4
+        }
+      ],
+      "bestAugments": [],
+      "levelingRoadmap": "Fast 9 • Top 4: 100.0% • Top 1: 50.0% • Hạng TB: 1.67 • Cấp TB: 10.0 (6 trận rank cao)",
+      "guideEarly": "Giữ máu và tích đồ chuẩn cho Sona; ưu tiên ghép sớm các trang bị lõi.",
+      "guideMid": "Kích mốc chính (6 Pentakill, 2 Dũng Sĩ) theo nhịp Fast 9.",
+      "guideLate": "Hoàn thiện khung 9 tướng (Top 4: 100.0% • Top 1: 50.0% • Hạng TB: 1.67 • Cấp TB: 10.0 (6 trận rank cao))."
+    },
+    {
+      "id": "comp_s19_pentakill_rakan",
+      "name": "Pentakill Rakan",
+      "tier": "S",
+      "playstyle": "Fast 9",
+      "difficulty": "Khó",
+      "avgPlacement": 1.73,
+      "traitsSummary": [
+        "7 Pentakill",
+        "2 Dũng Sĩ",
+        "1 Boy Band",
+        "4 Biên Đạo"
+      ],
+      "units": [
+        {
+          "championId": "DA_Rakan19",
+          "isCarry": true,
+          "isTank": false,
+          "items": [
+            "DA_VoidStaff",
+            "DA_Pentakill19_Emblem",
+            "DA_JeweledGauntlet"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 3,
+          "col": 0
+        },
+        {
+          "championId": "DA_Mordekaiser19",
+          "isCarry": true,
+          "isTank": false,
+          "items": [
+            "DA_EdgeOfNight",
+            "DA_GuinsoosRageblade",
+            "DA_Bloodthirster"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 3,
+          "col": 6
+        },
+        {
+          "championId": "DA_Nidalee19",
+          "isCarry": true,
+          "isTank": false,
+          "items": [
+            "DA_JeweledGauntlet",
+            "DA_Pentakill19_Emblem",
+            "DA_RabadonsDeathcap"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 3,
+          "col": 1
+        },
+        {
+          "championId": "DA_Garen19",
+          "isCarry": false,
+          "isTank": true,
+          "items": [
+            "DA_GargoyleStoneplate",
+            "DA_SteraksGage",
+            "DA_WarmogsArmor"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 0,
+          "col": 3
+        },
+        {
+          "championId": "DA_Yorick19",
+          "isCarry": false,
+          "isTank": true,
+          "items": [
+            "DA_GargoyleStoneplate",
+            "DA_SpiritVisage",
+            "DA_WarmogsArmor"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 0,
+          "col": 2
+        },
+        {
+          "championId": "DA_Kayle19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [
+            "DA_JeweledGauntlet",
+            "DA_RedBuff",
+            "DA_StrikersFlail"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 1,
+          "col": 3
+        },
+        {
+          "championId": "DA_Viego19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 1,
+          "col": 1
+        },
+        {
+          "championId": "DA_Karthus19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 1,
+          "col": 5
+        },
+        {
+          "championId": "DA_Olaf19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 2,
+          "col": 2
+        }
+      ],
+      "bestAugments": [],
+      "levelingRoadmap": "Fast 9 • Top 4: 100.0% • Top 1: 50.0% • Hạng TB: 1.73 • Cấp TB: 9.3 (30 trận rank cao)",
+      "guideEarly": "Giữ máu và tích đồ chuẩn cho Rakan; ưu tiên ghép sớm các trang bị lõi.",
+      "guideMid": "Kích mốc chính (7 Pentakill, 2 Dũng Sĩ) theo nhịp Fast 9.",
+      "guideLate": "Hoàn thiện khung 9 tướng (Top 4: 100.0% • Top 1: 50.0% • Hạng TB: 1.73 • Cấp TB: 9.3 (30 trận rank cao))."
+    },
+    {
+      "id": "comp_s19_c_phong_rakan",
+      "name": "Cổ Phong Rakan",
+      "tier": "S",
+      "playstyle": "Fast 9",
+      "difficulty": "Khó",
+      "avgPlacement": 1.73,
+      "traitsSummary": [
+        "4 Cổ Phong",
+        "2 Hitmaker",
+        "1 Boy Band",
+        "1 Ân Phong"
+      ],
+      "units": [
+        {
+          "championId": "DA_Rakan19",
+          "isCarry": true,
+          "isTank": false,
+          "items": [
+            "DA_ThiefsGloves",
+            "DA_JeweledGauntlet",
+            "DA_Morellonomicon"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 3,
+          "col": 0
+        },
+        {
+          "championId": "DA_LeeSin19",
+          "isCarry": true,
+          "isTank": false,
+          "items": [
+            "DA_EdgeOfNight",
+            "DA_SteraksGage",
+            "DA_Heavenscale19_HeavenlyPrayer"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 3,
+          "col": 6
+        },
+        {
+          "championId": "DA_Xayah19",
+          "isCarry": true,
+          "isTank": false,
+          "items": [
+            "DA_InfinityEdge",
+            "DA_SpearOfShojin",
+            "DA_LastWhisper"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 3,
+          "col": 1
+        },
+        {
+          "championId": "DA_Wukong19",
+          "isCarry": false,
+          "isTank": true,
+          "items": [
+            "DA_GargoyleStoneplate",
+            "DA_SpiritVisage",
+            "DA_Crownguard"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 0,
+          "col": 3
+        },
+        {
+          "championId": "DA_DrMundo19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [
+            "DA_GargoyleStoneplate",
+            "DA_Evenshroud",
+            "DA_IonicSpark"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 1,
+          "col": 3
+        },
+        {
+          "championId": "DA_Janna19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [
+            "DA_SpearOfShojin",
+            "DA_Morellonomicon",
+            "DA_Heavenscale19_HeavenlyPrayer"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 1,
+          "col": 1
+        },
+        {
+          "championId": "DA_MissFortune19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [
+            "DA_SpearOfShojin",
+            "DA_ThiefsGloves",
+            "DA_Morellonomicon"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 1,
+          "col": 5
+        },
+        {
+          "championId": "DA_Leona19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [
+            "DA_ThiefsGloves",
+            "DA_JeweledGauntlet",
+            "DA_SteadfastHeart"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 2,
+          "col": 2
+        },
+        {
+          "championId": "DA_KSante19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 2,
+          "col": 4
+        }
+      ],
+      "bestAugments": [],
+      "levelingRoadmap": "Fast 9 • Top 4: 100.0% • Top 1: 53.3% • Hạng TB: 1.73 • Cấp TB: 9.6 (15 trận rank cao)",
+      "guideEarly": "Giữ máu và tích đồ chuẩn cho Rakan; ưu tiên ghép sớm các trang bị lõi.",
+      "guideMid": "Kích mốc chính (4 Cổ Phong, 2 Hitmaker) theo nhịp Fast 9.",
+      "guideLate": "Hoàn thiện khung 9 tướng (Top 4: 100.0% • Top 1: 53.3% • Hạng TB: 1.73 • Cấp TB: 9.6 (15 trận rank cao))."
+    },
+    {
+      "id": "comp_s19_bi_n_o_smeech",
+      "name": "Biên Đạo Smeech",
+      "tier": "S",
+      "playstyle": "Fast 9",
+      "difficulty": "Khó",
+      "avgPlacement": 2.08,
+      "traitsSummary": [
+        "3 Biên Đạo",
+        "2 Jazz",
+        "2 Hát Chính",
+        "1 Heartsteel"
+      ],
+      "units": [
+        {
+          "championId": "DA_Rakan19",
+          "isCarry": true,
+          "isTank": false,
+          "items": [
+            "DA_Mosher19_Emblem",
+            "DA_ProtectorsVow",
+            "DA_VoidStaff"
+          ],
+          "stars": 1,
+          "starLevel": 1,
+          "row": 3,
+          "col": 0
+        },
+        {
+          "championId": "DA_Smeech19",
+          "isCarry": true,
+          "isTank": false,
+          "items": [
+            "DA_InfinityEdge",
+            "DA_Bloodthirster",
+            "DA_LastWhisper"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 3,
+          "col": 6
+        },
+        {
+          "championId": "DA_19_Ahri",
+          "isCarry": true,
+          "isTank": false,
+          "items": [
+            "DA_JeweledGauntlet",
+            "DA_SpearOfShojin",
+            "DA_RabadonsDeathcap"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 3,
+          "col": 1
+        },
+        {
+          "championId": "DA_Yuumi19",
+          "isCarry": true,
+          "isTank": false,
+          "items": [
+            "DA_JeweledGauntlet",
+            "DA_Mosher19_Emblem",
+            "DA_VoidStaff"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 3,
+          "col": 5
+        },
+        {
+          "championId": "DA_Garen19",
+          "isCarry": false,
+          "isTank": true,
+          "items": [
+            "DA_GargoyleStoneplate",
+            "DA_SteraksGage",
+            "DA_ThiefsGloves"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 0,
+          "col": 3
+        },
+        {
+          "championId": "DA_Leona19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [
+            "DA_ProtectorsVow",
+            "DA_IllBeats19_Emblem",
+            "DA_Crownguard"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 1,
+          "col": 3
+        },
+        {
+          "championId": "DA_Galio19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 1,
+          "col": 1
+        },
+        {
+          "championId": "DA_KSante19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [
+            "DA_WarmogsArmor",
+            "DA_Component_ChainVest",
+            "DA_ThiefsGloves"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 1,
+          "col": 5
+        },
+        {
+          "championId": "DA_Illaoi19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 2,
+          "col": 2
+        }
+      ],
+      "bestAugments": [],
+      "levelingRoadmap": "Fast 9 • Top 4: 84.6% • Top 1: 69.2% • Hạng TB: 2.08 • Cấp TB: 9.5 (13 trận rank cao)",
+      "guideEarly": "Giữ máu và tích đồ chuẩn cho Smeech; ưu tiên ghép sớm các trang bị lõi.",
+      "guideMid": "Kích mốc chính (3 Biên Đạo, 2 Jazz) theo nhịp Fast 9.",
+      "guideLate": "Hoàn thiện khung 9 tướng (Top 4: 84.6% • Top 1: 69.2% • Hạng TB: 2.08 • Cấp TB: 9.5 (13 trận rank cao))."
+    },
+    {
+      "id": "comp_s19_c_i_n_smeech",
+      "name": "Cổ Điển Smeech",
+      "tier": "S",
+      "playstyle": "Fast 9",
+      "difficulty": "Khó",
+      "avgPlacement": 2.11,
+      "traitsSummary": [
+        "4 Cổ Điển",
+        "3 Jazz",
+        "2 Hát Chính",
+        "2 Encore"
+      ],
+      "units": [
+        {
+          "championId": "DA_Smeech19",
+          "isCarry": true,
+          "isTank": false,
+          "items": [
+            "DA_SteraksGage",
+            "DA_HandOfJustice",
+            "DA_Virtuosos19_Emblem"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 3,
+          "col": 0
+        },
+        {
+          "championId": "DA_Vladimir19",
+          "isCarry": true,
+          "isTank": false,
+          "items": [
+            "DA_SpearOfShojin",
+            "DA_Morellonomicon",
+            "DA_BlueBuff"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 3,
+          "col": 6
+        },
+        {
+          "championId": "DA_Jhin19",
+          "isCarry": true,
+          "isTank": false,
+          "items": [
+            "DA_InfinityEdge",
+            "DA_LastWhisper",
+            "DA_Deathblade"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 3,
+          "col": 1
+        },
+        {
+          "championId": "DA_Thresh19",
+          "isCarry": false,
+          "isTank": true,
+          "items": [
+            "DA_GargoyleStoneplate",
+            "DA_SpiritVisage",
+            "DA_Crownguard"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 0,
+          "col": 3
+        },
+        {
+          "championId": "DA_Mel19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [
+            "DA_Morellonomicon",
+            "DA_VoidStaff",
+            "DA_Virtuosos19_Emblem"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 1,
+          "col": 3
+        },
+        {
+          "championId": "DA_Galio19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 1,
+          "col": 1
+        },
+        {
+          "championId": "DA_KSante19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 1,
+          "col": 5
+        },
+        {
+          "championId": "DA_Lucian19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 2,
+          "col": 2
+        },
+        {
+          "championId": "DA_Nasus19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 2,
+          "col": 4
+        }
+      ],
+      "bestAugments": [],
+      "levelingRoadmap": "Fast 9 • Top 4: 86.8% • Top 1: 50.0% • Hạng TB: 2.11 • Cấp TB: 9.5 (76 trận rank cao)",
+      "guideEarly": "Giữ máu và tích đồ chuẩn cho Smeech; ưu tiên ghép sớm các trang bị lõi.",
+      "guideMid": "Kích mốc chính (4 Cổ Điển, 3 Jazz) theo nhịp Fast 9.",
+      "guideLate": "Hoàn thiện khung 9 tướng (Top 4: 86.8% • Top 1: 50.0% • Hạng TB: 2.11 • Cấp TB: 9.5 (76 trận rank cao))."
+    },
+    {
+      "id": "comp_s19_heartsteel_rakan",
+      "name": "Heartsteel Rakan",
+      "tier": "S",
+      "playstyle": "Fast 9",
+      "difficulty": "Khó",
+      "avgPlacement": 2.12,
+      "traitsSummary": [
+        "7 Heartsteel",
+        "2 Vệ Sĩ",
+        "1 Boy Band",
+        "2 Quản Lý"
+      ],
+      "units": [
+        {
+          "championId": "DA_Rakan19",
+          "isCarry": true,
+          "isTank": false,
+          "items": [
+            "DA_RedBuff",
+            "DA_Morellonomicon",
+            "DA_Bloodthirster"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 3,
+          "col": 0
+        },
+        {
+          "championId": "DA_Aphelios19",
+          "isCarry": true,
+          "isTank": false,
+          "items": [
+            "DA_GuinsoosRageblade",
+            "DA_InfinityEdge",
+            "DA_LastWhisper"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 3,
+          "col": 6
+        },
+        {
+          "championId": "DA_Yone19",
+          "isCarry": true,
+          "isTank": false,
+          "items": [
+            "DA_Bloodthirster",
+            "DA_EdgeOfNight",
+            "DA_InfinityEdge"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 3,
+          "col": 1
+        },
+        {
+          "championId": "DA_Alune19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 1,
+          "col": 3
+        },
+        {
+          "championId": "DA_Leona19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [
+            "DA_SpiritVisage",
+            "DA_SteadfastHeart",
+            "DA_Heartsteel19_Emblem"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 1,
+          "col": 1
+        },
+        {
+          "championId": "DA_KSante19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [
+            "DA_Evenshroud",
+            "DA_WarmogsArmor",
+            "DA_ProtectorsVow"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 1,
+          "col": 5
+        },
+        {
+          "championId": "DA_Ezreal19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 2,
+          "col": 2
+        },
+        {
+          "championId": "DA_Kayn19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 2,
+          "col": 4
+        },
+        {
+          "championId": "DA_Sett19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 2,
+          "col": 0
+        }
+      ],
+      "bestAugments": [],
+      "levelingRoadmap": "Fast 9 • Top 4: 100.0% • Top 1: 29.4% • Hạng TB: 2.12 • Cấp TB: 9.2 (17 trận rank cao)",
+      "guideEarly": "Giữ máu và tích đồ chuẩn cho Rakan; ưu tiên ghép sớm các trang bị lõi.",
+      "guideMid": "Kích mốc chính (7 Heartsteel, 2 Vệ Sĩ) theo nhịp Fast 9.",
+      "guideLate": "Hoàn thiện khung 9 tướng (Top 4: 100.0% • Top 1: 29.4% • Hạng TB: 2.12 • Cấp TB: 9.2 (17 trận rank cao))."
+    },
+    {
+      "id": "comp_s19_hitmaker_smeech",
+      "name": "Hitmaker Smeech",
+      "tier": "S",
+      "playstyle": "Fast 9",
+      "difficulty": "Khó",
+      "avgPlacement": 2.12,
+      "traitsSummary": [
+        "4 Hitmaker",
+        "3 Jazz",
+        "2 Hát Chính",
+        "1 Heartsteel"
+      ],
+      "units": [
+        {
+          "championId": "DA_Rakan19",
+          "isCarry": true,
+          "isTank": false,
+          "items": [
+            "DA_ProtectorsVow",
+            "DA_EdgeOfNight",
+            "DA_Heartsteel19_Emblem"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 3,
+          "col": 0
+        },
+        {
+          "championId": "DA_Smeech19",
+          "isCarry": true,
+          "isTank": false,
+          "items": [
+            "DA_Hitmaker19_Emblem",
+            "DA_SteraksGage",
+            "DA_TitansResolve"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 3,
+          "col": 6
+        },
+        {
+          "championId": "DA_Rell19",
+          "isCarry": true,
+          "isTank": false,
+          "items": [
+            "DA_Artifact_MogulsMail",
+            "DA_Crownguard",
+            "DA_BrambleVest"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 3,
+          "col": 1
+        },
+        {
+          "championId": "DA_Xayah19",
+          "isCarry": true,
+          "isTank": false,
+          "items": [
+            "DA_LastWhisper",
+            "DA_InfinityEdge",
+            "DA_SpearOfShojin"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 3,
+          "col": 5
+        },
+        {
+          "championId": "DA_Wukong19",
+          "isCarry": false,
+          "isTank": true,
+          "items": [
+            "DA_Evenshroud",
+            "DA_WarmogsArmor",
+            "DA_SpiritVisage"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 0,
+          "col": 3
+        },
+        {
+          "championId": "DA_MissFortune19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [
+            "DA_SpearOfShojin",
+            "DA_Deathblade",
+            "DA_Mosher19_Emblem"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 1,
+          "col": 3
+        },
+        {
+          "championId": "DA_Nunu19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [
+            "DA_Choreographer19_Emblem",
+            "TFT_Emblem_CHANGEME",
+            "DA_AdaptiveHelm"
+          ],
+          "stars": 1,
+          "starLevel": 1,
+          "row": 1,
+          "col": 1
+        },
+        {
+          "championId": "DA_Galio19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [
+            "DA_ProtectorsVow",
+            "DA_WarmogsArmor",
+            "DA_ThiefsGloves"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 1,
+          "col": 5
+        },
+        {
+          "championId": "DA_Lucian19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 2,
+          "col": 2
+        }
+      ],
+      "bestAugments": [],
+      "levelingRoadmap": "Fast 9 • Top 4: 100.0% • Top 1: 25.0% • Hạng TB: 2.12 • Cấp TB: 9.4 (8 trận rank cao)",
+      "guideEarly": "Giữ máu và tích đồ chuẩn cho Smeech; ưu tiên ghép sớm các trang bị lõi.",
+      "guideMid": "Kích mốc chính (4 Hitmaker, 3 Jazz) theo nhịp Fast 9.",
+      "guideLate": "Hoàn thiện khung 9 tướng (Top 4: 100.0% • Top 1: 25.0% • Hạng TB: 2.12 • Cấp TB: 9.4 (8 trận rank cao))."
+    },
+    {
+      "id": "comp_s19_t_c_k_ch_rakan",
+      "name": "Tốc Kích Rakan",
+      "tier": "S",
+      "playstyle": "Fast 9",
+      "difficulty": "Khó",
+      "avgPlacement": 2.13,
+      "traitsSummary": [
+        "3 Tốc Kích",
+        "2 Hát Chính",
+        "2 Jazz",
+        "1 Boy Band"
+      ],
+      "units": [
+        {
+          "championId": "DA_Rakan19",
+          "isCarry": true,
+          "isTank": false,
+          "items": [
+            "DA_VoidStaff",
+            "DA_Morellonomicon",
+            "DA_JeweledGauntlet"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 3,
+          "col": 0
+        },
+        {
+          "championId": "DA_Kayle19",
+          "isCarry": true,
+          "isTank": false,
+          "items": [
+            "DA_JeweledGauntlet",
+            "DA_GuinsoosRageblade",
+            "DA_GiantSlayer"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 3,
+          "col": 6
+        },
+        {
+          "championId": "DA_Yorick19",
+          "isCarry": false,
+          "isTank": true,
+          "items": [
+            "DA_GargoyleStoneplate",
+            "DA_WarmogsArmor",
+            "DA_Crownguard"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 0,
+          "col": 3
+        },
+        {
+          "championId": "DA_Locke19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [
+            "DA_ThiefsGloves",
+            "DA_RabadonsDeathcap",
+            "DA_NashorsTooth"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 1,
+          "col": 3
+        },
+        {
+          "championId": "DA_Mel19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [
+            "DA_Component_NeedlesslyLargeRod",
+            "DA_Swiftstriker19_Emblem",
+            "DA_SpearOfShojin"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 1,
+          "col": 1
+        },
+        {
+          "championId": "DA_Bard19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [
+            "DA_Morellonomicon",
+            "DA_RedBuff",
+            "DA_VoidStaff"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 1,
+          "col": 5
+        },
+        {
+          "championId": "DA_Galio19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 2,
+          "col": 2
+        },
+        {
+          "championId": "DA_Swain19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 2,
+          "col": 4
+        },
+        {
+          "championId": "DA_Olaf19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 2,
+          "col": 0
+        }
+      ],
+      "bestAugments": [],
+      "levelingRoadmap": "Fast 9 • Top 4: 95.7% • Top 1: 43.5% • Hạng TB: 2.13 • Cấp TB: 9.4 (23 trận rank cao)",
+      "guideEarly": "Giữ máu và tích đồ chuẩn cho Rakan; ưu tiên ghép sớm các trang bị lõi.",
+      "guideMid": "Kích mốc chính (3 Tốc Kích, 2 Hát Chính) theo nhịp Fast 9.",
+      "guideLate": "Hoàn thiện khung 9 tướng (Top 4: 95.7% • Top 1: 43.5% • Hạng TB: 2.13 • Cấp TB: 9.4 (23 trận rank cao))."
+    },
+    {
+      "id": "comp_s19_c_i_n_rakan",
+      "name": "Cổ Điển Rakan",
+      "tier": "S",
+      "playstyle": "Fast 9",
+      "difficulty": "Khó",
+      "avgPlacement": 2.14,
+      "traitsSummary": [
+        "4 Cổ Điển",
+        "3 Jazz",
+        "2 Hát Chính",
+        "2 Encore"
+      ],
+      "units": [
+        {
+          "championId": "DA_Rakan19",
+          "isCarry": true,
+          "isTank": false,
+          "items": [
+            "DA_Morellonomicon",
+            "DA_JeweledGauntlet",
+            "DA_Virtuosos19_Emblem"
+          ],
+          "stars": 1,
+          "starLevel": 1,
+          "row": 3,
+          "col": 0
+        },
+        {
+          "championId": "DA_Smeech19",
+          "isCarry": true,
+          "isTank": false,
+          "items": [
+            "DA_ThiefsGloves",
+            "DA_SpiritVisage",
+            "DA_EdgeOfNight"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 3,
+          "col": 6
+        },
+        {
+          "championId": "DA_Vladimir19",
+          "isCarry": true,
+          "isTank": false,
+          "items": [
+            "DA_SpearOfShojin",
+            "DA_JeweledGauntlet",
+            "DA_AdaptiveHelm"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 3,
+          "col": 1
+        },
+        {
+          "championId": "DA_Jhin19",
+          "isCarry": true,
+          "isTank": false,
+          "items": [
+            "DA_InfinityEdge",
+            "DA_LastWhisper",
+            "DA_Deathblade"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 3,
+          "col": 5
+        },
+        {
+          "championId": "DA_Thresh19",
+          "isCarry": false,
+          "isTank": true,
+          "items": [
+            "DA_GargoyleStoneplate",
+            "DA_SpiritVisage",
+            "DA_Crownguard"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 0,
+          "col": 3
+        },
+        {
+          "championId": "DA_Mel19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 1,
+          "col": 3
+        },
+        {
+          "championId": "DA_Galio19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [
+            "DA_IllBeats19_Emblem",
+            "DA_Heartsteel19_Emblem",
+            "DA_GargoyleStoneplate"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 1,
+          "col": 1
+        },
+        {
+          "championId": "DA_Lucian19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 1,
+          "col": 5
+        },
+        {
+          "championId": "DA_Nasus19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 2,
+          "col": 2
+        }
+      ],
+      "bestAugments": [],
+      "levelingRoadmap": "Fast 9 • Top 4: 85.7% • Top 1: 57.1% • Hạng TB: 2.14 • Cấp TB: 9.3 (7 trận rank cao)",
+      "guideEarly": "Giữ máu và tích đồ chuẩn cho Rakan; ưu tiên ghép sớm các trang bị lõi.",
+      "guideMid": "Kích mốc chính (4 Cổ Điển, 3 Jazz) theo nhịp Fast 9.",
+      "guideLate": "Hoàn thiện khung 9 tướng (Top 4: 85.7% • Top 1: 57.1% • Hạng TB: 2.14 • Cấp TB: 9.3 (7 trận rank cao))."
+    },
+    {
+      "id": "comp_s19_beach_pop_rakan",
+      "name": "Beach Pop Rakan",
+      "tier": "S",
+      "playstyle": "Fast 9",
+      "difficulty": "Khó",
+      "avgPlacement": 2.17,
+      "traitsSummary": [
+        "7 Beach Pop",
+        "2 Dũng Sĩ",
+        "1 Boy Band",
+        "3 Biên Đạo"
+      ],
+      "units": [
+        {
+          "championId": "DA_Rakan19",
+          "isCarry": true,
+          "isTank": false,
+          "items": [
+            "DA_Oceansong19_Emblem",
+            "DA_VoidStaff",
+            "DA_RabadonsDeathcap"
+          ],
+          "stars": 1,
+          "starLevel": 1,
+          "row": 3,
+          "col": 0
+        },
+        {
+          "championId": "DA_Vladimir19",
+          "isCarry": true,
+          "isTank": false,
+          "items": [
+            "DA_KrakensFury",
+            "DA_AdaptiveHelm",
+            "DA_JeweledGauntlet"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 3,
+          "col": 6
+        },
+        {
+          "championId": "DA_Graves19",
+          "isCarry": true,
+          "isTank": false,
+          "items": [
+            "DA_ThiefsGloves",
+            "DA_AdaptiveHelm",
+            "DA_StrikersFlail"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 3,
+          "col": 1
+        },
+        {
+          "championId": "DA_Zac19",
+          "isCarry": false,
+          "isTank": true,
+          "items": [
+            "DA_GargoyleStoneplate",
+            "DA_WarmogsArmor",
+            "DA_Crownguard"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 0,
+          "col": 3
+        },
+        {
+          "championId": "DA_Taliyah19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [
+            "DA_Morellonomicon",
+            "DA_Virtuosos19_Emblem",
+            "DA_BlueBuff"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 1,
+          "col": 3
+        },
+        {
+          "championId": "DA_Syndra19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 1,
+          "col": 1
+        },
+        {
+          "championId": "DA_Renekton19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 1,
+          "col": 5
+        },
+        {
+          "championId": "DA_Taric19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 2,
+          "col": 2
+        },
+        {
+          "championId": "DA_Zoe19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 2,
+          "col": 4
+        }
+      ],
+      "bestAugments": [],
+      "levelingRoadmap": "Fast 9 • Top 4: 100.0% • Top 1: 33.3% • Hạng TB: 2.17 • Cấp TB: 9.5 (6 trận rank cao)",
+      "guideEarly": "Giữ máu và tích đồ chuẩn cho Rakan; ưu tiên ghép sớm các trang bị lõi.",
+      "guideMid": "Kích mốc chính (7 Beach Pop, 2 Dũng Sĩ) theo nhịp Fast 9.",
+      "guideLate": "Hoàn thiện khung 9 tướng (Top 4: 100.0% • Top 1: 33.3% • Hạng TB: 2.17 • Cấp TB: 9.5 (6 trận rank cao))."
+    },
+    {
+      "id": "comp_s19_v_s_vi",
+      "name": "Vệ Sĩ Vi",
+      "tier": "S",
+      "playstyle": "Slow Roll 5",
+      "difficulty": "Dễ",
+      "avgPlacement": 2.28,
+      "traitsSummary": [
+        "6 Vệ Sĩ",
+        "2 EDM",
+        "1 Heartsteel",
+        "1 Siêu Sao"
+      ],
+      "units": [
+        {
+          "championId": "DA_Vi19",
+          "isCarry": true,
+          "isTank": false,
+          "items": [
+            "DA_Bloodthirster",
+            "DA_ThiefsGloves",
+            "DA_SteraksGage"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 3,
+          "col": 0
+        },
+        {
+          "championId": "DA_Jax19",
+          "isCarry": true,
+          "isTank": false,
+          "items": [
+            "DA_TitansResolve",
+            "DA_SpearOfShojin",
+            "DA_Bloodthirster"
+          ],
+          "stars": 3,
+          "starLevel": 3,
+          "row": 3,
+          "col": 6
+        },
+        {
+          "championId": "DA_Seraphine19_Indie",
+          "isCarry": true,
+          "isTank": false,
+          "items": [
+            "DA_Morellonomicon",
+            "DA_VoidStaff",
+            "DA_JeweledGauntlet"
+          ],
+          "stars": 3,
+          "starLevel": 3,
+          "row": 3,
+          "col": 1
+        },
+        {
+          "championId": "DA_Nasus19",
+          "isCarry": false,
+          "isTank": true,
+          "items": [
+            "DA_WarmogsArmor",
+            "DA_Crownguard",
+            "DA_SteadfastHeart"
+          ],
+          "stars": 3,
+          "starLevel": 3,
+          "row": 0,
+          "col": 3
+        },
+        {
+          "championId": "DA_Vladimir19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [],
+          "stars": 1,
+          "starLevel": 1,
+          "row": 1,
+          "col": 3
+        },
+        {
+          "championId": "DA_Leona19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [
+            "DA_SteadfastHeart",
+            "DA_Crownguard",
+            "DA_WarmogsArmor"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 1,
+          "col": 1
+        },
+        {
+          "championId": "DA_KSante19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 1,
+          "col": 5
+        },
+        {
+          "championId": "DA_Kennen19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [
+            "DA_ThiefsGloves",
+            "DA_SteadfastHeart",
+            "DA_SpiritVisage"
+          ],
+          "stars": 3,
+          "starLevel": 3,
+          "row": 2,
+          "col": 2
+        },
+        {
+          "championId": "DA_Lillia19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [],
+          "stars": 3,
+          "starLevel": 3,
+          "row": 2,
+          "col": 4
+        }
+      ],
+      "bestAugments": [],
+      "levelingRoadmap": "Slow Roll 5 • Top 4: 91.3% • Top 1: 35.6% • Hạng TB: 2.28 • Cấp TB: 8.7 (104 trận rank cao)",
+      "guideEarly": "Giữ máu và tích đồ chuẩn cho Vi; ưu tiên ghép sớm các trang bị lõi.",
+      "guideMid": "Kích mốc chính (6 Vệ Sĩ, 2 EDM) theo nhịp Slow Roll 5.",
+      "guideLate": "Hoàn thiện khung 9 tướng (Top 4: 91.3% • Top 1: 35.6% • Hạng TB: 2.28 • Cấp TB: 8.7 (104 trận rank cao))."
+    },
+    {
+      "id": "comp_s19_v_s_vladimir",
+      "name": "Vệ Sĩ Vladimir",
+      "tier": "S",
+      "playstyle": "Slow Roll 6",
+      "difficulty": "Dễ",
+      "avgPlacement": 2.31,
+      "traitsSummary": [
+        "6 Vệ Sĩ",
+        "2 Cổ Điển",
+        "1 Siêu Sao",
+        "1 Heartsteel"
+      ],
+      "units": [
+        {
+          "championId": "DA_Vladimir19",
+          "isCarry": true,
+          "isTank": false,
+          "items": [
+            "DA_ArchangelsStaff",
+            "DA_SpearOfShojin",
+            "DA_Bodyguard19_Emblem"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 3,
+          "col": 0
+        },
+        {
+          "championId": "DA_Jax19",
+          "isCarry": true,
+          "isTank": false,
+          "items": [
+            "DA_SpearOfShojin",
+            "DA_TitansResolve",
+            "DA_Bloodthirster"
+          ],
+          "stars": 3,
+          "starLevel": 3,
+          "row": 3,
+          "col": 6
+        },
+        {
+          "championId": "DA_Seraphine19_Indie",
+          "isCarry": true,
+          "isTank": false,
+          "items": [
+            "DA_VoidStaff",
+            "DA_Morellonomicon",
+            "DA_SpearOfShojin"
+          ],
+          "stars": 3,
+          "starLevel": 3,
+          "row": 3,
+          "col": 1
+        },
+        {
+          "championId": "DA_Nasus19",
+          "isCarry": false,
+          "isTank": true,
+          "items": [
+            "DA_WarmogsArmor",
+            "DA_Crownguard",
+            "DA_SpiritVisage"
+          ],
+          "stars": 3,
+          "starLevel": 3,
+          "row": 0,
+          "col": 3
+        },
+        {
+          "championId": "DA_Vi19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [
+            "DA_ThiefsGloves",
+            "DA_SteraksGage",
+            "DA_Evenshroud"
+          ],
+          "stars": 1,
+          "starLevel": 1,
+          "row": 1,
+          "col": 3
+        },
+        {
+          "championId": "DA_Leona19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [
+            "DA_Crownguard",
+            "DA_ThiefsGloves",
+            "DA_GargoyleStoneplate"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 1,
+          "col": 1
+        },
+        {
+          "championId": "DA_KSante19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 1,
+          "col": 5
+        },
+        {
+          "championId": "DA_Kennen19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [],
+          "stars": 3,
+          "starLevel": 3,
+          "row": 2,
+          "col": 2
+        },
+        {
+          "championId": "DA_Lillia19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [],
+          "stars": 3,
+          "starLevel": 3,
+          "row": 2,
+          "col": 4
+        }
+      ],
+      "bestAugments": [],
+      "levelingRoadmap": "Slow Roll 6 • Top 4: 86.1% • Top 1: 41.7% • Hạng TB: 2.31 • Cấp TB: 8.9 (36 trận rank cao)",
+      "guideEarly": "Giữ máu và tích đồ chuẩn cho Vladimir; ưu tiên ghép sớm các trang bị lõi.",
+      "guideMid": "Kích mốc chính (6 Vệ Sĩ, 2 Cổ Điển) theo nhịp Slow Roll 6.",
+      "guideLate": "Hoàn thiện khung 9 tướng (Top 4: 86.1% • Top 1: 41.7% • Hạng TB: 2.31 • Cấp TB: 8.9 (36 trận rank cao))."
+    },
+    {
+      "id": "comp_s19_jazz_pyke",
+      "name": "Jazz Pyke",
+      "tier": "S",
+      "playstyle": "Fast 9",
+      "difficulty": "Khó",
+      "avgPlacement": 2.36,
+      "traitsSummary": [
+        "3 Jazz",
+        "3 Rock",
+        "2 Ngoại Đạo",
+        "2 Hát Chính"
+      ],
+      "units": [
+        {
+          "championId": "DA_Pyke19",
+          "isCarry": true,
+          "isTank": false,
+          "items": [
+            "DA_EdgeOfNight",
+            "DA_ThiefsGloves",
+            "DA_Bloodthirster"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 3,
+          "col": 0
+        },
+        {
+          "championId": "DA_Aurora19",
+          "isCarry": true,
+          "isTank": false,
+          "items": [
+            "DA_StrikersFlail",
+            "DA_JeweledGauntlet",
+            "DA_SpearOfShojin"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 3,
+          "col": 6
+        },
+        {
+          "championId": "DA_Locke19",
+          "isCarry": true,
+          "isTank": false,
+          "items": [
+            "DA_ThiefsGloves",
+            "DA_Evenshroud",
+            "DA_InfinityEdge"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 3,
+          "col": 1
+        },
+        {
+          "championId": "DA_Bard19",
+          "isCarry": true,
+          "isTank": false,
+          "items": [
+            "DA_VoidStaff",
+            "DA_RedBuff",
+            "DA_SpearOfShojin"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 3,
+          "col": 5
+        },
+        {
+          "championId": "DA_Alistar19",
+          "isCarry": false,
+          "isTank": true,
+          "items": [
+            "DA_ProtectorsVow",
+            "DA_GargoyleStoneplate",
+            "DA_SpiritVisage"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 0,
+          "col": 3
+        },
+        {
+          "championId": "DA_Smeech19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [
+            "DA_IonicSpark",
+            "DA_ThiefsGloves",
+            "DA_Evenshroud"
+          ],
+          "stars": 1,
+          "starLevel": 1,
+          "row": 1,
+          "col": 3
+        },
+        {
+          "championId": "DA_Mel19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 1,
+          "col": 1
+        },
+        {
+          "championId": "DA_Galio19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 1,
+          "col": 5
+        },
+        {
+          "championId": "DA_Swain19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [
+            "DA_TacticiansCrown",
+            "DA_Crownguard",
+            "DA_Mosher19_Emblem"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 2,
+          "col": 2
+        }
+      ],
+      "bestAugments": [],
+      "levelingRoadmap": "Fast 9 • Top 4: 90.9% • Top 1: 36.4% • Hạng TB: 2.36 • Cấp TB: 9.1 (11 trận rank cao)",
+      "guideEarly": "Giữ máu và tích đồ chuẩn cho Pyke; ưu tiên ghép sớm các trang bị lõi.",
+      "guideMid": "Kích mốc chính (3 Jazz, 3 Rock) theo nhịp Fast 9.",
+      "guideLate": "Hoàn thiện khung 9 tướng (Top 4: 90.9% • Top 1: 36.4% • Hạng TB: 2.36 • Cấp TB: 9.1 (11 trận rank cao))."
+    },
+    {
+      "id": "comp_s19_ionic_spark_rakan",
+      "name": "Ionic Spark Rakan",
+      "tier": "S",
+      "playstyle": "Fast 9",
+      "difficulty": "Khó",
+      "avgPlacement": 2.36,
+      "traitsSummary": [
+        "3 Ionic Spark",
+        "2 Hitmaker",
+        "2 Hát Chính",
+        "1 Boy Band"
+      ],
+      "units": [
+        {
+          "championId": "DA_Rakan19",
+          "isCarry": true,
+          "isTank": false,
+          "items": [
+            "DA_VoidStaff",
+            "DA_RedBuff",
+            "DA_BlueBuff"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 3,
+          "col": 0
+        },
+        {
+          "championId": "DA_Jinx19",
+          "isCarry": true,
+          "isTank": false,
+          "items": [
+            "DA_GuinsoosRageblade",
+            "DA_InfinityEdge",
+            "DA_KrakensFury"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 3,
+          "col": 6
+        },
+        {
+          "championId": "DA_Yuumi19",
+          "isCarry": true,
+          "isTank": false,
+          "items": [
+            "DA_ThiefsGloves",
+            "DA_SpearOfShojin",
+            "DA_RabadonsDeathcap"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 3,
+          "col": 1
+        },
+        {
+          "championId": "DA_Shyvana19",
+          "isCarry": false,
+          "isTank": true,
+          "items": [
+            "DA_GargoyleStoneplate",
+            "DA_Crownguard",
+            "DA_SpiritVisage"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 0,
+          "col": 3
+        },
+        {
+          "championId": "DA_Mel19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [
+            "DA_JeweledGauntlet",
+            "DA_SpearOfShojin",
+            "DA_RabadonsDeathcap_Radiant"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 1,
+          "col": 3
+        },
+        {
+          "championId": "DA_Braum19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [
+            "DA_ThiefsGloves",
+            "DA_WarmogsArmor",
+            "DA_DragonsClaw"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 1,
+          "col": 1
+        },
+        {
+          "championId": "DA_Galio19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [
+            "DA_SunfireCape",
+            "DA_Component_ChainVest",
+            "DA_Component_NegatronCloak"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 1,
+          "col": 5
+        },
+        {
+          "championId": "DA_Annie19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 2,
+          "col": 2
+        },
+        {
+          "championId": "DA_Lucian19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 2,
+          "col": 4
+        }
+      ],
+      "bestAugments": [],
+      "levelingRoadmap": "Fast 9 • Top 4: 90.9% • Top 1: 27.3% • Hạng TB: 2.36 • Cấp TB: 9.3 (11 trận rank cao)",
+      "guideEarly": "Giữ máu và tích đồ chuẩn cho Rakan; ưu tiên ghép sớm các trang bị lõi.",
+      "guideMid": "Kích mốc chính (3 Ionic Spark, 2 Hitmaker) theo nhịp Fast 9.",
+      "guideLate": "Hoàn thiện khung 9 tướng (Top 4: 90.9% • Top 1: 27.3% • Hạng TB: 2.36 • Cấp TB: 9.3 (11 trận rank cao))."
+    },
+    {
+      "id": "comp_s19_d_ng_s_rakan",
+      "name": "Dũng Sĩ Rakan",
+      "tier": "S",
+      "playstyle": "Fast 9",
+      "difficulty": "Khó",
+      "avgPlacement": 2.44,
+      "traitsSummary": [
+        "4 Dũng Sĩ",
+        "3 Beach Pop",
+        "2 Ngoại Đạo",
+        "1 Boy Band"
+      ],
+      "units": [
+        {
+          "championId": "DA_Rakan19",
+          "isCarry": true,
+          "isTank": false,
+          "items": [
+            "DA_EdgeOfNight",
+            "DA_SpearOfShojin",
+            "DA_Morellonomicon"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 3,
+          "col": 0
+        },
+        {
+          "championId": "DA_Graves19",
+          "isCarry": true,
+          "isTank": false,
+          "items": [
+            "DA_HandOfJustice",
+            "DA_Deathblade",
+            "DA_SteraksGage"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 3,
+          "col": 6
+        },
+        {
+          "championId": "DA_Vayne19",
+          "isCarry": true,
+          "isTank": false,
+          "items": [
+            "DA_GuinsoosRageblade",
+            "DA_LastWhisper",
+            "DA_KrakensFury"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 3,
+          "col": 1
+        },
+        {
+          "championId": "DA_Zac19",
+          "isCarry": false,
+          "isTank": true,
+          "items": [
+            "DA_GargoyleStoneplate",
+            "DA_SpiritVisage",
+            "DA_WarmogsArmor"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 0,
+          "col": 3
+        },
+        {
+          "championId": "DA_Pyke19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [
+            "DA_ThiefsGloves",
+            "DA_JeweledGauntlet",
+            "DA_AdaptiveHelm"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 1,
+          "col": 3
+        },
+        {
+          "championId": "DA_Yorick19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [
+            "DA_GargoyleStoneplate",
+            "DA_ThiefsGloves",
+            "DA_Bloodthirster"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 1,
+          "col": 1
+        },
+        {
+          "championId": "DA_Gnar19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 1,
+          "col": 5
+        },
+        {
+          "championId": "DA_Olaf19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 2,
+          "col": 2
+        },
+        {
+          "championId": "DA_Taric19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 2,
+          "col": 4
+        }
+      ],
+      "bestAugments": [],
+      "levelingRoadmap": "Fast 9 • Top 4: 100.0% • Top 1: 33.3% • Hạng TB: 2.44 • Cấp TB: 9.2 (9 trận rank cao)",
+      "guideEarly": "Giữ máu và tích đồ chuẩn cho Rakan; ưu tiên ghép sớm các trang bị lõi.",
+      "guideMid": "Kích mốc chính (4 Dũng Sĩ, 3 Beach Pop) theo nhịp Fast 9.",
+      "guideLate": "Hoàn thiện khung 9 tướng (Top 4: 100.0% • Top 1: 33.3% • Hạng TB: 2.44 • Cấp TB: 9.2 (9 trận rank cao))."
+    },
+    {
+      "id": "comp_s19_k_da_smeech",
+      "name": "K/DA Smeech",
+      "tier": "S",
+      "playstyle": "Fast 9",
+      "difficulty": "Khó",
+      "avgPlacement": 2.49,
+      "traitsSummary": [
+        "4 K/DA",
+        "3 Jazz",
+        "2 Vệ Sĩ",
+        "2 Hát Chính"
+      ],
+      "units": [
+        {
+          "championId": "DA_Smeech19",
+          "isCarry": true,
+          "isTank": false,
+          "items": [
+            "DA_SteraksGage",
+            "DA_EdgeOfNight",
+            "DA_HandOfJustice"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 3,
+          "col": 0
+        },
+        {
+          "championId": "DA_19_Ahri",
+          "isCarry": true,
+          "isTank": false,
+          "items": [
+            "DA_JeweledGauntlet",
+            "DA_SpearOfShojin",
+            "DA_RabadonsDeathcap"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 3,
+          "col": 6
+        },
+        {
+          "championId": "DA_Yuumi19",
+          "isCarry": true,
+          "isTank": false,
+          "items": [
+            "DA_VoidStaff",
+            "DA_Morellonomicon",
+            "DA_JeweledGauntlet"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 3,
+          "col": 1
+        },
+        {
+          "championId": "DA_Garen19",
+          "isCarry": false,
+          "isTank": true,
+          "items": [
+            "DA_SteraksGage",
+            "DA_GargoyleStoneplate",
+            "DA_Crownguard"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 0,
+          "col": 3
+        },
+        {
+          "championId": "DA_Leona19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [
+            "DA_GargoyleStoneplate",
+            "DA_SpiritVisage",
+            "DA_IonicSpark"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 1,
+          "col": 3
+        },
+        {
+          "championId": "DA_Galio19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 1,
+          "col": 1
+        },
+        {
+          "championId": "DA_KSante19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 1,
+          "col": 5
+        },
+        {
+          "championId": "DA_Illaoi19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 2,
+          "col": 2
+        },
+        {
+          "championId": "DA_Lucian19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 2,
+          "col": 4
+        }
+      ],
+      "bestAugments": [],
+      "levelingRoadmap": "Fast 9 • Top 4: 84.9% • Top 1: 34.9% • Hạng TB: 2.49 • Cấp TB: 9.4 (146 trận rank cao)",
+      "guideEarly": "Giữ máu và tích đồ chuẩn cho Smeech; ưu tiên ghép sớm các trang bị lõi.",
+      "guideMid": "Kích mốc chính (4 K/DA, 3 Jazz) theo nhịp Fast 9.",
+      "guideLate": "Hoàn thiện khung 9 tướng (Top 4: 84.9% • Top 1: 34.9% • Hạng TB: 2.49 • Cấp TB: 9.4 (146 trận rank cao))."
+    },
+    {
+      "id": "comp_s19_rock_rakan",
+      "name": "Rock Rakan",
+      "tier": "S",
+      "playstyle": "Fast 9",
+      "difficulty": "Khó",
+      "avgPlacement": 2.5,
+      "traitsSummary": [
+        "3 Rock",
+        "2 Hát Chính",
+        "2 Tốc Kích",
+        "2 Jazz"
+      ],
+      "units": [
+        {
+          "championId": "DA_Rakan19",
+          "isCarry": true,
+          "isTank": false,
+          "items": [
+            "DA_Morellonomicon",
+            "DA_VoidStaff",
+            "DA_EdgeOfNight"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 3,
+          "col": 0
+        },
+        {
+          "championId": "DA_Aurora19",
+          "isCarry": true,
+          "isTank": false,
+          "items": [
+            "DA_SpearOfShojin",
+            "DA_JeweledGauntlet",
+            "DA_StrikersFlail"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 3,
+          "col": 6
+        },
+        {
+          "championId": "DA_Alistar19",
+          "isCarry": false,
+          "isTank": true,
+          "items": [
+            "DA_ProtectorsVow",
+            "DA_GargoyleStoneplate",
+            "DA_WarmogsArmor"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 0,
+          "col": 3
+        },
+        {
+          "championId": "DA_Pyke19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [
+            "DA_EdgeOfNight",
+            "DA_LastWhisper",
+            "DA_Deathblade"
+          ],
+          "stars": 1,
+          "starLevel": 1,
+          "row": 1,
+          "col": 3
+        },
+        {
+          "championId": "DA_Locke19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [
+            "DA_ThiefsGloves",
+            "DA_SteraksGage",
+            "DA_Bloodthirster"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 1,
+          "col": 1
+        },
+        {
+          "championId": "DA_Mel19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 1,
+          "col": 5
+        },
+        {
+          "championId": "DA_Bard19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 2,
+          "col": 2
+        },
+        {
+          "championId": "DA_Galio19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 2,
+          "col": 4
+        },
+        {
+          "championId": "DA_Swain19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 2,
+          "col": 0
+        }
+      ],
+      "bestAugments": [],
+      "levelingRoadmap": "Fast 9 • Top 4: 90.9% • Top 1: 36.4% • Hạng TB: 2.50 • Cấp TB: 9.0 (22 trận rank cao)",
+      "guideEarly": "Giữ máu và tích đồ chuẩn cho Rakan; ưu tiên ghép sớm các trang bị lõi.",
+      "guideMid": "Kích mốc chính (3 Rock, 2 Hát Chính) theo nhịp Fast 9.",
+      "guideLate": "Hoàn thiện khung 9 tướng (Top 4: 90.9% • Top 1: 36.4% • Hạng TB: 2.50 • Cấp TB: 9.0 (22 trận rank cao))."
+    },
+    {
+      "id": "comp_s19_heartsteel_miss_fortune",
+      "name": "Heartsteel Miss Fortune",
+      "tier": "S",
+      "playstyle": "Fast 9",
+      "difficulty": "Khó",
+      "avgPlacement": 2.5,
+      "traitsSummary": [
+        "3 Heartsteel",
+        "2 Vệ Sĩ",
+        "2 Quản Lý",
+        "1 Hãng Đĩa"
+      ],
+      "units": [
+        {
+          "championId": "DA_Aphelios19",
+          "isCarry": true,
+          "isTank": false,
+          "items": [
+            "DA_GuinsoosRageblade",
+            "DA_KrakensFury",
+            "DA_InfinityEdgeRadiant"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 3,
+          "col": 0
+        },
+        {
+          "championId": "DA_MissFortune19",
+          "isCarry": true,
+          "isTank": false,
+          "items": [
+            "DA_SpearOfShojin",
+            "DA_Morellonomicon",
+            "DA_Heartsteel19_Emblem"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 3,
+          "col": 6
+        },
+        {
+          "championId": "DA_Alune19",
+          "isCarry": true,
+          "isTank": false,
+          "items": [
+            "DA_Component_SparringGloves",
+            "DA_ThiefsGloves",
+            "DA_Bloodthirster"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 3,
+          "col": 1
+        },
+        {
+          "championId": "DA_Xayah19",
+          "isCarry": true,
+          "isTank": false,
+          "items": [
+            "DA_LastWhisper",
+            "DA_InfinityEdge",
+            "DA_BlueBuff"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 3,
+          "col": 5
+        },
+        {
+          "championId": "DA_Yone19",
+          "isCarry": true,
+          "isTank": false,
+          "items": [
+            "DA_HextechGunblade",
+            "DA_GiantSlayer",
+            "DA_KrakensFury"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 3,
+          "col": 2
+        },
+        {
+          "championId": "DA_DrMundo19",
+          "isCarry": false,
+          "isTank": true,
+          "items": [
+            "DA_SpiritVisage",
+            "DA_GargoyleStoneplate",
+            "DA_AdaptiveHelm"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 0,
+          "col": 3
+        },
+        {
+          "championId": "DA_Rell19",
+          "isCarry": false,
+          "isTank": true,
+          "items": [
+            "DA_ThiefsGloves",
+            "DA_AdaptiveHelm",
+            "DA_Crownguard"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 0,
+          "col": 2
+        },
+        {
+          "championId": "DA_Leona19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [
+            "DA_Component_NegatronCloak",
+            "DA_ThiefsGloves",
+            "DA_Quicksilver"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 1,
+          "col": 3
+        },
+        {
+          "championId": "DA_KSante19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [
+            "DA_SpiritVisage",
+            "DA_ProtectorsVow",
+            "DA_AdaptiveHelm"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 1,
+          "col": 1
+        }
+      ],
+      "bestAugments": [],
+      "levelingRoadmap": "Fast 9 • Top 4: 66.7% • Top 1: 50.0% • Hạng TB: 2.50 • Cấp TB: 9.2 (6 trận rank cao)",
+      "guideEarly": "Giữ máu và tích đồ chuẩn cho Miss Fortune; ưu tiên ghép sớm các trang bị lõi.",
+      "guideMid": "Kích mốc chính (3 Heartsteel, 2 Vệ Sĩ) theo nhịp Fast 9.",
+      "guideLate": "Hoàn thiện khung 9 tướng (Top 4: 66.7% • Top 1: 50.0% • Hạng TB: 2.50 • Cấp TB: 9.2 (6 trận rank cao))."
+    },
+    {
+      "id": "comp_s19_pentakill_smeech",
+      "name": "Pentakill Smeech",
+      "tier": "S",
+      "playstyle": "Fast 9",
+      "difficulty": "Khó",
+      "avgPlacement": 2.56,
+      "traitsSummary": [
+        "5 Pentakill",
+        "2 Hát Chính",
+        "2 Dũng Sĩ",
+        "2 Pháp Sư"
+      ],
+      "units": [
+        {
+          "championId": "DA_Smeech19",
+          "isCarry": true,
+          "isTank": false,
+          "items": [
+            "DA_HandOfJustice",
+            "DA_LastWhisper",
+            "DA_Pentakill19_Emblem"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 3,
+          "col": 0
+        },
+        {
+          "championId": "DA_Mordekaiser19",
+          "isCarry": true,
+          "isTank": false,
+          "items": [
+            "DA_EdgeOfNight",
+            "DA_GuinsoosRageblade",
+            "DA_JeweledGauntlet"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 3,
+          "col": 6
+        },
+        {
+          "championId": "DA_Nidalee19",
+          "isCarry": true,
+          "isTank": false,
+          "items": [
+            "DA_Arcanist19_Emblem",
+            "DA_AdaptiveHelm",
+            "DA_ThiefsGloves"
+          ],
+          "stars": 1,
+          "starLevel": 1,
+          "row": 3,
+          "col": 1
+        },
+        {
+          "championId": "DA_Kayle19",
+          "isCarry": true,
+          "isTank": false,
+          "items": [
+            "DA_JeweledGauntlet",
+            "DA_GuinsoosRageblade",
+            "DA_VoidStaff"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 3,
+          "col": 5
+        },
+        {
+          "championId": "DA_Yorick19",
+          "isCarry": false,
+          "isTank": true,
+          "items": [
+            "DA_GargoyleStoneplate",
+            "DA_WarmogsArmor",
+            "DA_Frontman19_Emblem"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 0,
+          "col": 3
+        },
+        {
+          "championId": "DA_Galio19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [
+            "DA_ThiefsGloves",
+            "DA_NashorsTooth",
+            "DA_HandOfJustice"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 1,
+          "col": 3
+        },
+        {
+          "championId": "DA_Swain19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [
+            "DA_ThiefsGloves",
+            "DA_AdaptiveHelm",
+            "DA_StrikersFlail"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 1,
+          "col": 1
+        },
+        {
+          "championId": "DA_Viego19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 1,
+          "col": 5
+        },
+        {
+          "championId": "DA_Olaf19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 2,
+          "col": 2
+        }
+      ],
+      "bestAugments": [],
+      "levelingRoadmap": "Fast 9 • Top 4: 88.9% • Top 1: 33.3% • Hạng TB: 2.56 • Cấp TB: 9.4 (9 trận rank cao)",
+      "guideEarly": "Giữ máu và tích đồ chuẩn cho Smeech; ưu tiên ghép sớm các trang bị lõi.",
+      "guideMid": "Kích mốc chính (5 Pentakill, 2 Hát Chính) theo nhịp Fast 9.",
+      "guideLate": "Hoàn thiện khung 9 tướng (Top 4: 88.9% • Top 1: 33.3% • Hạng TB: 2.56 • Cấp TB: 9.4 (9 trận rank cao))."
+    },
+    {
+      "id": "comp_s19_jazz_rakan",
+      "name": "Jazz Rakan",
+      "tier": "S",
+      "playstyle": "Fast 9",
+      "difficulty": "Khó",
+      "avgPlacement": 2.56,
+      "traitsSummary": [
+        "3 Jazz",
+        "2 Hát Chính",
+        "1 Boy Band",
+        "2 Hitmaker"
+      ],
+      "units": [
+        {
+          "championId": "DA_Rakan19",
+          "isCarry": true,
+          "isTank": false,
+          "items": [
+            "DA_EdgeOfNight",
+            "DA_VoidStaff",
+            "DA_Morellonomicon"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 3,
+          "col": 0
+        },
+        {
+          "championId": "DA_Jinx19",
+          "isCarry": true,
+          "isTank": false,
+          "items": [
+            "DA_GuinsoosRageblade",
+            "DA_InfinityEdge",
+            "DA_LastWhisper"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 3,
+          "col": 6
+        },
+        {
+          "championId": "DA_Shyvana19",
+          "isCarry": false,
+          "isTank": true,
+          "items": [
+            "DA_GargoyleStoneplate",
+            "DA_Crownguard",
+            "DA_SpiritVisage"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 0,
+          "col": 3
+        },
+        {
+          "championId": "DA_Smeech19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [
+            "DA_SteraksGage",
+            "DA_EdgeOfNight",
+            "DA_RedBuff"
+          ],
+          "stars": 1,
+          "starLevel": 1,
+          "row": 1,
+          "col": 3
+        },
+        {
+          "championId": "DA_Yuumi19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [
+            "DA_SpearOfShojin",
+            "DA_RabadonsDeathcap",
+            "DA_GiantSlayer"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 1,
+          "col": 1
+        },
+        {
+          "championId": "DA_Braum19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [
+            "DA_WarmogsArmor",
+            "DA_Evenshroud",
+            "DA_Oceansong19_Emblem"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 1,
+          "col": 5
+        },
+        {
+          "championId": "DA_Galio19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [
+            "DA_WarmogsArmor",
+            "DA_Component_GiantsBelt",
+            "DA_Mosher19_Emblem"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 2,
+          "col": 2
+        },
+        {
+          "championId": "DA_Annie19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 2,
+          "col": 4
+        },
+        {
+          "championId": "DA_Lucian19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 2,
+          "col": 0
+        }
+      ],
+      "bestAugments": [],
+      "levelingRoadmap": "Fast 9 • Top 4: 100.0% • Top 1: 22.2% • Hạng TB: 2.56 • Cấp TB: 9.6 (9 trận rank cao)",
+      "guideEarly": "Giữ máu và tích đồ chuẩn cho Rakan; ưu tiên ghép sớm các trang bị lõi.",
+      "guideMid": "Kích mốc chính (3 Jazz, 2 Hát Chính) theo nhịp Fast 9.",
+      "guideLate": "Hoàn thiện khung 9 tướng (Top 4: 100.0% • Top 1: 22.2% • Hạng TB: 2.56 • Cấp TB: 9.6 (9 trận rank cao))."
+    },
+    {
+      "id": "comp_s19_bi_n_o_rakan",
+      "name": "Biên Đạo Rakan",
+      "tier": "S",
+      "playstyle": "Fast 9",
+      "difficulty": "Khó",
+      "avgPlacement": 2.6,
+      "traitsSummary": [
+        "4 Biên Đạo",
+        "1 Synthwave",
+        "1 Boy Band",
+        "1 Heartsteel"
+      ],
+      "units": [
+        {
+          "championId": "DA_Rakan19",
+          "isCarry": true,
+          "isTank": false,
+          "items": [
+            "DA_Morellonomicon",
+            "DA_JeweledGauntlet",
+            "DA_VoidStaff"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 3,
+          "col": 0
+        },
+        {
+          "championId": "DA_Nidalee19",
+          "isCarry": true,
+          "isTank": false,
+          "items": [
+            "DA_JeweledGauntlet",
+            "DA_SpearOfShojin",
+            "DA_BlueBuff"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 3,
+          "col": 6
+        },
+        {
+          "championId": "DA_19_Ahri",
+          "isCarry": true,
+          "isTank": false,
+          "items": [
+            "DA_JeweledGauntlet",
+            "DA_BlueBuff",
+            "DA_SpearOfShojin"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 3,
+          "col": 1
+        },
+        {
+          "championId": "DA_Garen19",
+          "isCarry": false,
+          "isTank": true,
+          "items": [
+            "DA_SteraksGage",
+            "DA_GargoyleStoneplate",
+            "DA_Crownguard"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 0,
+          "col": 3
+        },
+        {
+          "championId": "DA_Leona19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [
+            "DA_GargoyleStoneplate",
+            "DA_WarmogsArmor",
+            "DA_SpiritVisage"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 1,
+          "col": 3
+        },
+        {
+          "championId": "DA_Galio19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 1,
+          "col": 1
+        },
+        {
+          "championId": "DA_KSante19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 1,
+          "col": 5
+        },
+        {
+          "championId": "DA_Illaoi19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 2,
+          "col": 2
+        },
+        {
+          "championId": "DA_Lucian19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 2,
+          "col": 4
+        }
+      ],
+      "bestAugments": [],
+      "levelingRoadmap": "Fast 9 • Top 4: 84.0% • Top 1: 44.0% • Hạng TB: 2.60 • Cấp TB: 9.1 (25 trận rank cao)",
+      "guideEarly": "Giữ máu và tích đồ chuẩn cho Rakan; ưu tiên ghép sớm các trang bị lõi.",
+      "guideMid": "Kích mốc chính (4 Biên Đạo, 1 Synthwave) theo nhịp Fast 9.",
+      "guideLate": "Hoàn thiện khung 9 tướng (Top 4: 84.0% • Top 1: 44.0% • Hạng TB: 2.60 • Cấp TB: 9.1 (25 trận rank cao))."
+    },
+    {
+      "id": "comp_s19_k_da_rakan",
+      "name": "K/DA Rakan",
+      "tier": "S",
+      "playstyle": "Fast 9",
+      "difficulty": "Khó",
+      "avgPlacement": 2.62,
+      "traitsSummary": [
+        "4 K/DA",
+        "1 Boy Band",
+        "2 Vệ Sĩ",
+        "3 Biên Đạo"
+      ],
+      "units": [
+        {
+          "championId": "DA_Rakan19",
+          "isCarry": true,
+          "isTank": false,
+          "items": [
+            "DA_Morellonomicon",
+            "DA_EdgeOfNight",
+            "DA_VoidStaff"
+          ],
+          "stars": 1,
+          "starLevel": 1,
+          "row": 3,
+          "col": 0
+        },
+        {
+          "championId": "DA_19_Ahri",
+          "isCarry": true,
+          "isTank": false,
+          "items": [
+            "DA_JeweledGauntlet",
+            "DA_SpearOfShojin",
+            "DA_StrikersFlail"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 3,
+          "col": 6
+        },
+        {
+          "championId": "DA_Garen19",
+          "isCarry": false,
+          "isTank": true,
+          "items": [
+            "DA_SteraksGage",
+            "DA_GargoyleStoneplate",
+            "DA_WarmogsArmor"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 0,
+          "col": 3
+        },
+        {
+          "championId": "DA_Leona19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [
+            "DA_GargoyleStoneplate",
+            "DA_WarmogsArmor",
+            "DA_SteraksGage"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 1,
+          "col": 3
+        },
+        {
+          "championId": "DA_Yuumi19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [
+            "DA_VoidStaff",
+            "DA_SpearOfShojin",
+            "DA_GiantSlayer"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 1,
+          "col": 1
+        },
+        {
+          "championId": "DA_Galio19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 1,
+          "col": 5
+        },
+        {
+          "championId": "DA_KSante19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 2,
+          "col": 2
+        },
+        {
+          "championId": "DA_Illaoi19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 2,
+          "col": 4
+        },
+        {
+          "championId": "DA_Lucian19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 2,
+          "col": 0
+        }
+      ],
+      "bestAugments": [],
+      "levelingRoadmap": "Fast 9 • Top 4: 91.7% • Top 1: 29.2% • Hạng TB: 2.62 • Cấp TB: 9.1 (24 trận rank cao)",
+      "guideEarly": "Giữ máu và tích đồ chuẩn cho Rakan; ưu tiên ghép sớm các trang bị lõi.",
+      "guideMid": "Kích mốc chính (4 K/DA, 1 Boy Band) theo nhịp Fast 9.",
+      "guideLate": "Hoàn thiện khung 9 tướng (Top 4: 91.7% • Top 1: 29.2% • Hạng TB: 2.62 • Cấp TB: 9.1 (24 trận rank cao))."
+    },
+    {
+      "id": "comp_s19_x_thu_t_s_pyke",
+      "name": "Xạ Thuật Sư Pyke",
+      "tier": "S",
+      "playstyle": "Fast 9",
+      "difficulty": "Khó",
+      "avgPlacement": 2.65,
+      "traitsSummary": [
+        "4 Xạ Thuật Sư",
+        "3 Rock",
+        "2 Ngoại Đạo",
+        "1 Tango"
+      ],
+      "units": [
+        {
+          "championId": "DA_Pyke19",
+          "isCarry": true,
+          "isTank": false,
+          "items": [
+            "DA_EdgeOfNight",
+            "DA_HandOfJustice",
+            "DA_SteraksGage"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 3,
+          "col": 0
+        },
+        {
+          "championId": "DA_Graves19",
+          "isCarry": true,
+          "isTank": false,
+          "items": [
+            "DA_SteraksGage",
+            "DA_HandOfJustice",
+            "DA_Deathblade"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 3,
+          "col": 6
+        },
+        {
+          "championId": "DA_Vayne19",
+          "isCarry": true,
+          "isTank": false,
+          "items": [
+            "DA_GuinsoosRageblade",
+            "DA_InfinityEdge",
+            "DA_KrakensFury"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 3,
+          "col": 1
+        },
+        {
+          "championId": "DA_Yorick19",
+          "isCarry": false,
+          "isTank": true,
+          "items": [
+            "DA_Evenshroud",
+            "DA_SunfireCape",
+            "DA_Crownguard"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 0,
+          "col": 3
+        },
+        {
+          "championId": "DA_Zac19",
+          "isCarry": false,
+          "isTank": true,
+          "items": [
+            "DA_GargoyleStoneplate",
+            "DA_ProtectorsVow",
+            "DA_Crownguard"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 0,
+          "col": 2
+        },
+        {
+          "championId": "DA_TwistedFate19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [
+            "DA_GuinsoosRageblade",
+            "DA_JeweledGauntlet",
+            "DA_LastWhisper"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 1,
+          "col": 3
+        },
+        {
+          "championId": "DA_Gnar19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 1,
+          "col": 1
+        },
+        {
+          "championId": "DA_Olaf19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 1,
+          "col": 5
+        },
+        {
+          "championId": "DA_Taric19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 2,
+          "col": 2
+        }
+      ],
+      "bestAugments": [],
+      "levelingRoadmap": "Fast 9 • Top 4: 87.0% • Top 1: 21.7% • Hạng TB: 2.65 • Cấp TB: 9.7 (23 trận rank cao)",
+      "guideEarly": "Giữ máu và tích đồ chuẩn cho Pyke; ưu tiên ghép sớm các trang bị lõi.",
+      "guideMid": "Kích mốc chính (4 Xạ Thuật Sư, 3 Rock) theo nhịp Fast 9.",
+      "guideLate": "Hoàn thiện khung 9 tướng (Top 4: 87.0% • Top 1: 21.7% • Hạng TB: 2.65 • Cấp TB: 9.7 (23 trận rank cao))."
+    },
+    {
+      "id": "comp_s19_phi_th_ng_baron_nashor",
+      "name": "Phi Thường Baron Nashor",
+      "tier": "S",
+      "playstyle": "Slow Roll 7",
+      "difficulty": "Dễ",
+      "avgPlacement": 2.73,
+      "traitsSummary": [
+        "5 Phi Thường",
+        "1 Heartsteel",
+        "1 Nhạc Sĩ",
+        "1 Quái Vật Solo"
+      ],
+      "units": [
+        {
+          "championId": "DA_BaronNashor19",
+          "isCarry": true,
+          "isTank": false,
+          "items": [
+            "DA_BlueBuff",
+            "DA_HandOfJustice",
+            "DA_JeweledGauntlet"
+          ],
+          "stars": 1,
+          "starLevel": 1,
+          "row": 3,
+          "col": 0
+        },
+        {
+          "championId": "DA_Malzahar19",
+          "isCarry": true,
+          "isTank": false,
+          "items": [
+            "DA_JeweledGauntlet",
+            "DA_RabadonsDeathcap",
+            "DA_StrikersFlail"
+          ],
+          "stars": 3,
+          "starLevel": 3,
+          "row": 3,
+          "col": 6
+        },
+        {
+          "championId": "DA_Amumu19",
+          "isCarry": false,
+          "isTank": true,
+          "items": [
+            "DA_GargoyleStoneplate",
+            "DA_SpiritVisage",
+            "TFT_Emblem_CHANGEME"
+          ],
+          "stars": 3,
+          "starLevel": 3,
+          "row": 0,
+          "col": 3
+        },
+        {
+          "championId": "DA_Alune19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [
+            "DA_AdaptiveHelm",
+            "DA_Morellonomicon",
+            "DA_ArchangelsStaff"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 1,
+          "col": 3
+        },
+        {
+          "championId": "DA_Braum19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 1,
+          "col": 1
+        },
+        {
+          "championId": "DA_Ekko19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [
+            "DA_GargoyleStoneplate",
+            "DA_SunfireCape",
+            "DA_SpiritVisage"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 1,
+          "col": 5
+        },
+        {
+          "championId": "DA_Lux19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 2,
+          "col": 2
+        },
+        {
+          "championId": "DA_Neeko19",
+          "isCarry": false,
+          "isTank": false,
+          "items": [
+            "DA_TacticiansCrown",
+            "DA_DemonVision19_Emblem",
+            "DA_Component_RecurveBow"
+          ],
+          "stars": 2,
+          "starLevel": 2,
+          "row": 2,
+          "col": 4
+        }
+      ],
+      "bestAugments": [],
+      "levelingRoadmap": "Slow Roll 7 • Top 4: 80.0% • Top 1: 20.0% • Hạng TB: 2.73 • Cấp TB: 8.5 (15 trận rank cao)",
+      "guideEarly": "Giữ máu và tích đồ chuẩn cho Baron Nashor; ưu tiên ghép sớm các trang bị lõi.",
+      "guideMid": "Kích mốc chính (5 Phi Thường, 1 Heartsteel) theo nhịp Slow Roll 7.",
+      "guideLate": "Hoàn thiện khung 8 tướng (Top 4: 80.0% • Top 1: 20.0% • Hạng TB: 2.73 • Cấp TB: 8.5 (15 trận rank cao))."
+    }
+  ],
   "regions": [
     {
       "id": "TFT_Portals_Unique_AugmentRerolls",
